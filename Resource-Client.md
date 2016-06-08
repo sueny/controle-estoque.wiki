@@ -13,7 +13,7 @@
 -	id		: number
 -	name		: string
 -	type		: char (F [Pessoa Física] , J [Pessoa Jurídica])
--	date 		: date
+-	date 		: date (É gerado automaticamente no back no caso de create/update)
 -	gender		: char (F [Feminino] , M [Masculino])
 -	phoneNumber	: string
 -	cellNumber	: string
