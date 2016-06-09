@@ -3,10 +3,14 @@
 ####Rotas
 
 ```
-/customer
+/cliente
 	/cadastrar
 	/remover
 	/listar
+/listarpornome
+Nome%
+
+
 ```
 ####Formato dos dados
 
