@@ -1,9 +1,3 @@
-/listarporcliente
-Param: idcliente
-
-
-
-
 ###Consignação ###
 ####Rotas
 
