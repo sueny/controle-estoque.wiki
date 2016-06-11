@@ -1,9 +1,6 @@
-/cadastrar
-Param: Objeto: consignação 
-
 /listarporcliente
 Param: idcliente
-//trazer todas as consignações em aberto 
+
 
 
 
@@ -13,7 +10,10 @@ Param: idcliente
 ```
 /consignacao
 	/cadastrar
+
 	/listarporcliente
+		parametro: idCliente
+		retorno: devolver todas as consignações em aberto pertencente ao cliente informado
 ```
 ####Formato dos dados
 
