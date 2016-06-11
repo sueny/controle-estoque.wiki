@@ -3,31 +3,28 @@
 ####Rotas
 
 ```
-/cliente
+/customer
 	/cadastrar
 	/remover
 	/listar
-/listarpornome
-Nome%
-
-
 ```
 ####Formato dos dados
 
--	id		: number
--	name		: string
--	type		: char (F [Pessoa Física] , J [Pessoa Jurídica])
--	date 		: date (É gerado automaticamente no back no caso de create/update)
--	gender		: char (F [Feminino] , M [Masculino])
--	phoneNumber	: string
--	cellNumber	: string
--	rg		: string
--	cpfCnpj		: string
--	ie		: string
--	address		: string
--	number		: string
--	city		: string
--	state		: string
--	zipCode		: string
--	email		: string
--	obs		: string
+- id              : Integer 
+- name            : String
+- type            : Char (F [Pessoa Física] , J [Pessoa Jurídica]) - mudei o tipo da propriedade, pois em versões anteriores estava como "boolean"
+- date 			  : Date
+- gender		  : char (F [Feminino] , M [Masculino]) - (não retirei do sistema, mas acho que esta propriedade nao esta em uso.)
+- phoneNumber     : String
+- cellNumber      : String
+- rg              : String
+- cpfCnpj         : String
+- ie              : String
+- address         : String
+- number          : String
+- neighborhood    : String
+- city            : String
+- state           : String
+- zipCode         : String
+- email           : String
+- obs             : String
