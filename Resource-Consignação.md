@@ -23,11 +23,13 @@ Param: idcliente
     "dataSaida": Date,
     "dataRetorno": Date,
     "client": Client,
-    "productList": [{
-        "product" : Product,
-        "quantity" : Integer,
-        "price" : Double
-    }],
+    "productList": [
+        {
+            "product" : Product,
+            "quantity" : Integer,
+            "price" : Double
+        }
+    ],
     "obs": String
 }
 ```
