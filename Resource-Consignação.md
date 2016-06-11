@@ -6,7 +6,7 @@
 	/cadastrar
 
 	/listarporcliente
-		parametro: idCliente
+		parametro: Cliente (preencher o id)
 		retorno: devolver todas as consignações em aberto pertencente ao cliente informado
 ```
 ####Formato dos dados
