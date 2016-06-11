@@ -14,6 +14,7 @@
 ```
 {
     "id": Integer,
+    "type": char,
     "dataSaida": Date,
     "dataRetorno": Date,
     "client": Client,
