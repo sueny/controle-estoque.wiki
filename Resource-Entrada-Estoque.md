@@ -22,5 +22,15 @@
 ####Exemplo
 
 ```
-Colocarei em breve um exemplo. :D
+{
+    "id": 1,
+    "data": "23-04-2016",
+    "product": {
+        "id": 6,
+        ... //demais atributos de produto
+    },
+    "quantity": 100,
+    "price": 9.99,
+    "obs": null
+}
 ```
