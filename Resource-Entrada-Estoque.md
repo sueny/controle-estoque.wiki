@@ -2,7 +2,7 @@
 ####Rotas
 
 ```
-/entrada
+/estoque
 	/cadastrar
 	/listar
 ```
