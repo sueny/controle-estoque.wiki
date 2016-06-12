@@ -13,6 +13,7 @@
     "dataSaida": Date,
     "dataRetorno": Date,
     "client": Client,
+    "consignment": Consignment (Consignação),
     "productList": [
         {
             "product" : Product,
