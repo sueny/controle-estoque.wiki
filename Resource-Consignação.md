@@ -35,8 +35,8 @@
 {
     "id": 1,
     "type": "C",
-    "dataSaida": "11-06-2016",
-    "dataRetorno": "30-06-2016",
+    "dataSaida": "2016-06-11",
+    "dataRetorno": "2016-06-30",
     "client": {
         "id": 1,
         "name": "maria",
