@@ -20,7 +20,7 @@
     "client": Client,
     "productList": [
         {
-            "product" : Product,
+            "stock" : Stock,
             "quantity" : Integer,
             "price" : Double
         }
