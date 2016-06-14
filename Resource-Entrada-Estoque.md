@@ -24,7 +24,7 @@
 ```
 {
     "id": 1,
-    "data": "23-04-2016",
+    "data": "2016-04-23",
     "product": {
         "id": 6,
         ... //demais atributos de produto
