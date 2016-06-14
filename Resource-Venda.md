@@ -52,3 +52,10 @@
     "obs": "se quiser colocar observação"
 }
 ```
+
+
+Vincular ao estoque ao invés do produto.
+Consignação e venda decrementar o estoque.
+
+Acerto da consignação incrementar o estoque com a quantidade de retorno.
+
