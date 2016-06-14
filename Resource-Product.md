@@ -7,6 +7,7 @@
 	/cadastrar
 	/remover
 	/listar
+	/listarpornomeskucode
 ```
 ####Formato dos dados
 
