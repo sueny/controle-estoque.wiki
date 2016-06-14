@@ -1,10 +1,14 @@
-###Entrada Estoque###
+###Estoque ###
 ####Rotas
 
 ```
 /estoque
 	/cadastrar
 	/listar
+
+	/listarproduto
+		parametro: Produto (preencher o name ou skucode)
+		retorno: devolver lista de produto em estoque
 ```
 ####Formato dos dados
 
