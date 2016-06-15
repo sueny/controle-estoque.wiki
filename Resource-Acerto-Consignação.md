@@ -53,3 +53,5 @@
     ]
 }
 ```
+
+> Nota: Ao cadastar um acerto de consignação, a quantidade de retorno é automaticamente incrementada de volta no estoque;
