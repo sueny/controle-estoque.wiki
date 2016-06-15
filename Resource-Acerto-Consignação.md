@@ -16,7 +16,7 @@
     "consignment": Consignment (Consignação),
     "productList": [
         {
-            "product" : Product,
+            "stock" : Stock,
             "quantity" : Integer,
             "quantityAcerto" : Integer,
             "quantityRetorno" : Integer
