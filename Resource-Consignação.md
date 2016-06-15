@@ -47,14 +47,11 @@
             "price": 24.99,
             "stock": {
                 "id": 1,
-                "data": "2016-04-23",
-                "quantity": 95,
-                "price": 9.99,
-                "obs": null,
                 "product": {
                     "id": 6
                     //demais informações de product
                 }
+                //demais informações de stock
             }
         }
     ],
