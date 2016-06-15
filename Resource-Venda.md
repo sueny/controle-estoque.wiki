@@ -16,7 +16,7 @@
     "client": Client,
     "productList": [
         {
-            "product" : Product,
+            "stock" : Stock,
             "quantity" : Integer,
             "price" : Double
         }
@@ -29,23 +29,19 @@
 
 ```
 {
-    "id": 1,
     "type": "V",
-    "dataSaida": "2016-06-11",
-    "dataRetorno": "2016-06-30",
+    "dataSaida": "2016-06-11"
     "client": {
-        "id": 1,
-        ...//demais atributos de cliente
+        "id": 1
+        //demais informações de client
     },
     "productList": [
         {
-            "quantity": 5,
-            "price": 24.99,
-            "product": {
-                "id": 6,
-                "skuCode": "PLS001",
-                "name": "legging",
-                ...//demais atributos de produto
+            "quantity": 20,
+            "price": 21.99,
+            "stock": {
+                "id": 1
+                //demais informações de estoque e do produto em estoque
             }
         }
     ],
@@ -54,8 +50,5 @@
 ```
 
 
-Vincular ao estoque ao invés do produto.
-Consignação e venda decrementar o estoque.
-
-Acerto da consignação incrementar o estoque com a quantidade de retorno.
+> Nota: Ao cadastrar uma venda é automaticamente decrementada a quantidade de produto em estoque.
 
