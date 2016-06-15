@@ -31,24 +31,25 @@
 ```
 {
     "id": 1,
-    "dataSaida": "2016-06-13",
-    "dataRetorno": "2016-06-30",
-    "consignment": {
-        "id": 1
-    },
+    "dataSaida": "2016-06-14",
     "client": {
         "id": 1
+        //demais informações de client
+    },
+    "consignment": {
+        "id": 1
+        //demais informações da consignação
     },
     "productList": [
         {
-            "quantity": 3,
-            "quantityAcerto": 1,
+            "quantity": 5,
+            "quantityAcerto": 4,
             "quantityRetorno": 1,
-            "product": {
-                "id": 6
+            "stock": {
+                "id": 1
+                //demais informações de estoque e produto em estoque
             }
         }
-    ],
-    "obs": "observação opcional"
+    ]
 }
 ```
