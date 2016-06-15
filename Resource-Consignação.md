@@ -59,3 +59,5 @@
     "obs": "se quiser colocar observação"
 }
 ```
+
+> Nota: Ao realizar uma consignação a quantidade de produto em estoque é automaticamente decrementada.
