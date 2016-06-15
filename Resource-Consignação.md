@@ -35,25 +35,30 @@
 {
     "id": 1,
     "type": "C",
-    "dataSaida": "2016-06-11",
-    "dataRetorno": "2016-06-30",
+    "dataSaida": "2016-06-10",
+    "dataRetorno": "2016-06-29",
     "client": {
-        "id": 1,
-        "name": "maria",
-        ...//demais atributos de cliente
+        "id": 1
+        //demais informações de client
     },
     "productList": [
         {
             "quantity": 5,
             "price": 24.99,
-            "product": {
-                "id": 6,
-                "skuCode": "PLS001",
-                "name": "legging",
-                ...//demais atributos de produto
+            "stock": {
+                "id": 1,
+                "data": "2016-04-23",
+                "quantity": 95,
+                "price": 9.99,
+                "obs": null,
+                "product": {
+                    "id": 6
+                    //demais informações de product
+                }
             }
         }
     ],
+    "open": true,
     "obs": "se quiser colocar observação"
 }
 ```
