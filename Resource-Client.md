@@ -16,7 +16,7 @@
 ```
  {
     "id": Integer, //not null
-    "name": String, //Not null, size max = 5 
+    "name": String, //Not null, size (max = 50) 
     "type": char,
     "phoneNumber": String,
     "cellNumber": String,
