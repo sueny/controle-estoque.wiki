@@ -15,23 +15,23 @@
 
 ```
  {
-    "id": Integer,
-    "name": String,
+    "id": Integer, //not null
+    "name": String, //Not null, size max = 5 
     "type": char,
     "phoneNumber": String,
     "cellNumber": String,
-    "cpf": String,
-    "cnpj": String,
-    "rg": String,
-    "ie": String,
-    "address": String,
-    "number": String,
-    "neighborhood": String,
-    "city": String,
-    "state": String,
-    "cep": String,
-    "email": String,
-    "obs": String
+    "cpf": String, //size (max = 11)
+    "cnpj": String, //size (max = 14)
+    "rg": String, // size (max = 50)
+    "ie": String, // size (max = 20)
+    "address": String, // size (max = 50)
+    "number": String, // size (max = 50)
+    "neighborhood": String, // size (max = 50)
+    "city": String, // size (max = 50)
+    "state": String, 
+    "cep": String, // size (max = 8)
+    "email": String, 
+    "obs": String // size (max = 255)
 }
 ```
 
