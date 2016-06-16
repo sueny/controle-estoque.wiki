@@ -25,7 +25,7 @@
     "rg": String, // size (max = 50)
     "ie": String, // size (max = 20)
     "address": String, // size (max = 50)
-    "number": String, // size (max = 50)
+    "number": String, // size (max = 10)
     "neighborhood": String, // size (max = 50)
     "city": String, // size (max = 50)
     "state": String, 
